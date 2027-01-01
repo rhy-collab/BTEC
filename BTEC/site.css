@@ -68,11 +68,12 @@ p { margin: 0; }
 
 .hero { overflow: hidden; padding: clamp(54px, 8vw, 92px) 0; background: radial-gradient(circle at 8% 3%, rgba(200,244,223,.72), transparent 30%), radial-gradient(circle at 90% 8%, rgba(238,228,247,.92), transparent 32%), var(--paper); }
 .hero-grid { display: grid; grid-template-columns: 1.08fr .92fr; align-items: center; gap: clamp(2rem, 6vw, 5.5rem); }
+.hero h1 { font-size: clamp(2rem, 1.5rem + 2.25vw, 3.5rem); text-wrap: balance; }
 .hero h1 span { color: var(--plum); }
 .hero .lede { margin-top: 1.4rem; }
 .hero-note { max-width: 660px; margin-top: 1rem; color: var(--muted); font-size: .82rem; }
 .hero-photo { position: relative; min-height: 540px; overflow: hidden; border-radius: 150px 28px 28px 28px; box-shadow: var(--shadow); }
-.hero-photo img { width: 100%; height: 100%; object-fit: cover; }
+.hero-photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 70% center; }
 .hero-card { position: absolute; right: 18px; bottom: 18px; max-width: 250px; padding: 1.2rem; border-radius: 18px; background: rgba(255,255,255,.94); box-shadow: var(--shadow); }
 .hero-card strong { display: block; font: 800 1.08rem/1.25 "Manrope", sans-serif; }
 .hero-card span { display: block; margin-top: .35rem; color: var(--muted); font-size: .84rem; }
@@ -111,6 +112,8 @@ p { margin: 0; }
 .check-list { display: grid; gap: .75rem; margin: 1.7rem 0 0; padding: 0; list-style: none; }
 .check-list li { position: relative; padding-left: 1.8rem; color: var(--muted); }
 .check-list li::before { position: absolute; left: 0; top: .15rem; color: var(--plum); font-weight: 800; content: "✓"; }
+.section-dark .check-list li { color: #d8d0df; }
+.section-dark .check-list li::before { color: var(--mint); }
 .callout { margin-top: 1.3rem; padding: 1.1rem 1.25rem; border-left: 3px solid var(--coral); background: #fff4ef; color: #57464b; font-size: .9rem; }
 
 .compare { width: 100%; border-collapse: collapse; overflow: hidden; border-radius: 22px; background: var(--white); box-shadow: 0 0 0 1px var(--line); }
